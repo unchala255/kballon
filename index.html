@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kballon - Balloon Pop Game</title>
+    <meta name="description" content="เกมยิงลูกโป่งสุดหรู ดีไซน์ทันสมัย และเล่นสนุก">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- HUD -->
+        <div id="hud">
+            <div class="hud-item">
+                Score: <span id="score">0</span>
+            </div>
+            <div class="hud-item">
+                Time: <span id="time">60</span>s
+            </div>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen">
+            <h1>KBALLON</h1>
+            <p>Pop as many balloons as you can in 60 seconds!</p>
+            <button id="start-btn" class="btn">Play Now</button>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over-screen" class="screen hidden">
+            <h1>GAME OVER</h1>
+            <p>Your Final Score: <span id="final-score">0</span></p>
+            <button id="restart-btn" class="btn">Try Again</button>
+        </div>
+
+        <!-- Game Canvas Area -->
+        <div id="game-canvas"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
